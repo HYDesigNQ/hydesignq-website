@@ -1,29 +1,97 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HYDesigNQ</title>
 
 <style>
-html, body{
-    margin:0;
-    padding:0;
-    width:100%;
-    height:100%;
-    background:#ffffff;
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #000;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
 }
 
-img{
-    width:100%;
-    height:100%;
-    object-fit:contain;
-    display:block;
+video {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: #000;
+}
+
+.overlay {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    color: white;
+    width: 90%;
+}
+
+.contact-links {
+    margin-bottom: 12px;
+}
+
+.contact-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    margin: 0 15px;
+}
+
+.contact-links a:hover {
+    color: #c77d3a;
+}
+
+.tagline {
+    font-size: 0.9rem;
+    color: #d0d0d0;
+}
+
+.licences {
+    font-size: 0.8rem;
+    color: #b0b0b0;
+    margin-top: 6px;
 }
 </style>
 </head>
 
 <body>
-<img src="Website%20coming%20soon%20Presentation.png" alt="HYDesigNQ Website Coming Soon">
+
+<video autoplay muted loop playsinline>
+    <source src="coming-soon.mp4" type="video/mp4">
+</video>
+
+<div class="overlay">
+
+    <div class="contact-links">
+        <a href="mailto:keith@hydesignq.com.au">
+            📧 keith@hydesignq.com.au
+        </a>
+
+        <a href="tel:+61498074139">
+            📞 0498 074 139
+        </a>
+    </div>
+
+    <div class="tagline">
+        Hydraulic Services, Fire Sprinkler &
+        Water-Based Fire Systems Design
+    </div>
+
+    <div class="licences">
+        ABN 29251405665 |
+        QBCC Lic 1304651 |
+        AHSCA QF3075
+    </div>
+
+</div>
+
 </body>
 </html>
