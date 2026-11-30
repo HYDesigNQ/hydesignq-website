@@ -7,8 +7,7 @@
 
 <style>
 
-html,
-body {
+html, body {
     margin: 0;
     padding: 0;
     height: 100%;
@@ -26,38 +25,14 @@ video {
     background: #000;
 }
 
-.copper-top,
-.copper-bottom {
-    position: fixed;
-    left: 0;
-    width: 100%;
-    height: 120px;
-    z-index: 9999;
-
-    background-image: url('Copper Band.png');
-    background-size: 100% 100%;
-    background-repeat: no-repeat;
-}
-
-.copper-top {
-    top: 0;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.45);
-}
-
-.copper-bottom {
-    bottom: 0;
-    box-shadow: 0 -4px 12px rgba(0,0,0,0.45);
-}
-
 .overlay {
     position: fixed;
-    bottom: 130px;
+    bottom: 30px;
     left: 50%;
     transform: translateX(-50%);
     text-align: center;
     color: white;
     width: 90%;
-    z-index: 10000;
 }
 
 .contact-links {
@@ -72,7 +47,7 @@ video {
 }
 
 .contact-links a:hover {
-    color: #f0b27a;
+    color: #c77d3a;
 }
 
 .tagline {
@@ -90,9 +65,6 @@ video {
 </head>
 
 <body>
-
-<div class="copper-top"></div>
-<div class="copper-bottom"></div>
 
 <video autoplay muted loop playsinline>
     <source src="HYDesigNQ_coming-soon.mp4" type="video/mp4">
